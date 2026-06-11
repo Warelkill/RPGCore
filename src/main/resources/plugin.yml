@@ -1,0 +1,7 @@
+name: RPGCore
+version: '${project.version}'
+main: fr.rpgcore.Main
+api-version: '1.21'
+commands:
+  test:
+    description: Test command to test ... lol

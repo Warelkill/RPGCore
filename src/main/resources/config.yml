@@ -1,0 +1,5 @@
+database:
+  url: localhost:3306
+  username: root
+  password: root
+  table_name: rpgcore
